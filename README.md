@@ -1,6 +1,3 @@
 My first GitHub project.
-Version 2.
-First computer edit.
-Second computer edit.
+Version from computer 2.
 Development continues on another computer.
-
